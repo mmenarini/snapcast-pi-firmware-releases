@@ -1,0 +1,11 @@
+[
+  {
+    "version": 1,
+    "tag": "firmware-r1",
+    "sourceCommit": "06afc75be807052b06662e94f4d4a78615174498",
+    "buildroot": "2026.05.1",
+    "snapclient": "0.35.0",
+    "sendspin": "1.8.2",
+    "publishedAt": "2026-08-29T01:02:00Z"
+  }
+]
