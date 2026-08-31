@@ -52,5 +52,14 @@
         "snapclient":  "0.35.0",
         "sendspin":  "1.8.2b",
         "publishedAt":  "2026-08-31T19:42:35Z"
+    },
+    {
+        "version":  7,
+        "tag":  "firmware-r7",
+        "sourceCommit":  "d3284e8d6b16062ba8051b77c0af1c0d3a3db53d",
+        "buildroot":  "2026.05.1",
+        "snapclient":  "0.35.0",
+        "sendspin":  "1.8.2b",
+        "publishedAt":  "2026-08-31T20:13:53Z"
     }
 ]
