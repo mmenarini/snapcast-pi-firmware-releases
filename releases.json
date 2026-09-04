@@ -106,5 +106,14 @@
         "snapclient":  "0.35.0",
         "sendspin":  "1.8.2c",
         "publishedAt":  "2026-09-02T19:05:35Z"
+    },
+    {
+        "version":  13,
+        "tag":  "firmware-r13",
+        "sourceCommit":  "ec6d9e59656b9cb23994d10f99c0ed0b660dd947",
+        "buildroot":  "2026.05.1\r",
+        "snapclient":  "0.35.0\r",
+        "sendspin":  "10.0.0\r",
+        "publishedAt":  "2026-09-04T01:06:53Z"
     }
 ]
