@@ -1,128 +1,137 @@
 [
-    {
-        "version":  1,
-        "tag":  "firmware-r1",
-        "sourceCommit":  "06afc75be807052b06662e94f4d4a78615174498",
-        "buildroot":  "2026.05.1",
-        "snapclient":  "0.35.0",
-        "sendspin":  "1.8.2",
-        "publishedAt":  "2026-08-29T01:02:00Z"
-    },
-    {
-        "version":  2,
-        "tag":  "firmware-r2",
-        "sourceCommit":  "6909b87880932fc7038f1a4395144848815b64e8",
-        "buildroot":  "2026.05.1",
-        "snapclient":  "0.35.0",
-        "sendspin":  "1.8.2",
-        "publishedAt":  "2026-08-29T03:07:29Z"
-    },
-    {
-        "version":  3,
-        "tag":  "firmware-r3",
-        "sourceCommit":  "63e87cdac3670f1ccf9c686f3befaf8f00f1a4c6",
-        "buildroot":  "2026.05.1",
-        "snapclient":  "0.35.0",
-        "sendspin":  "1.8.2",
-        "publishedAt":  "2026-08-29T03:40:41Z"
-    },
-    {
-        "version":  4,
-        "tag":  "firmware-r4",
-        "sourceCommit":  "7d92bf02b9e72cb0116e75d37e580fd911cf7b8b",
-        "buildroot":  "2026.05.1",
-        "snapclient":  "0.35.0",
-        "sendspin":  "1.8.2",
-        "publishedAt":  "2026-08-29T03:45:59Z"
-    },
-    {
-        "version":  5,
-        "tag":  "firmware-r5",
-        "sourceCommit":  "ac001f80738b413c0a8221b5ae01974a68a45b37",
-        "buildroot":  "2026.05.1",
-        "snapclient":  "0.35.0",
-        "sendspin":  "1.8.2",
-        "publishedAt":  "2026-08-29T03:53:10Z"
-    },
-    {
-        "version":  6,
-        "tag":  "firmware-r6",
-        "sourceCommit":  "79cecb38d3af9a92dff32e28dbc3e4ccd7a7f4fd",
-        "buildroot":  "2026.05.1",
-        "snapclient":  "0.35.0",
-        "sendspin":  "1.8.2b",
-        "publishedAt":  "2026-08-31T19:42:35Z"
-    },
-    {
-        "version":  7,
-        "tag":  "firmware-r7",
-        "sourceCommit":  "d3284e8d6b16062ba8051b77c0af1c0d3a3db53d",
-        "buildroot":  "2026.05.1",
-        "snapclient":  "0.35.0",
-        "sendspin":  "1.8.2b",
-        "publishedAt":  "2026-08-31T20:13:53Z"
-    },
-    {
-        "version":  8,
-        "tag":  "firmware-r8",
-        "sourceCommit":  "b5f2fb4f85d34404e4f905c9b71a4c19c9b632d7",
-        "buildroot":  "2026.05.1",
-        "snapclient":  "0.35.0",
-        "sendspin":  "1.8.2b",
-        "publishedAt":  "2026-08-31T22:38:04Z"
-    },
-    {
-        "version":  9,
-        "tag":  "firmware-r9",
-        "sourceCommit":  "624a467a8877f7de20a1605713da097573c9a843",
-        "buildroot":  "2026.05.1",
-        "snapclient":  "0.35.0",
-        "sendspin":  "1.8.2b",
-        "publishedAt":  "2026-09-01T08:08:31Z"
-    },
-    {
-        "version":  10,
-        "tag":  "firmware-r10",
-        "sourceCommit":  "4f9ae16c92ebca5bc6610fb7da1e289b7fa566d1",
-        "buildroot":  "2026.05.1",
-        "snapclient":  "0.35.0",
-        "sendspin":  "1.8.2b",
-        "publishedAt":  "2026-09-01T08:20:29Z"
-    },
-    {
-        "version":  11,
-        "tag":  "firmware-r11",
-        "sourceCommit":  "0e8dd4b530be763bc55eae5275887003bb0b090d",
-        "buildroot":  "2026.05.1",
-        "snapclient":  "0.35.0",
-        "sendspin":  "1.8.2b",
-        "publishedAt":  "2026-09-01T14:59:55Z"
-    },
-    {
-        "version":  12,
-        "tag":  "firmware-r12",
-        "sourceCommit":  "8beaaa1bfe8340313812bb9454a48183f572406b",
-        "buildroot":  "2026.05.1",
-        "snapclient":  "0.35.0",
-        "sendspin":  "1.8.2c",
-        "publishedAt":  "2026-09-02T19:05:35Z"
-    },
-    {
-        "version":  13,
-        "tag":  "firmware-r13",
-        "sourceCommit":  "ec6d9e59656b9cb23994d10f99c0ed0b660dd947",
-        "buildroot":  "2026.05.1\r",
-        "snapclient":  "0.35.0\r",
-        "sendspin":  "10.0.0\r",
-        "publishedAt":  "2026-09-04T01:06:53Z"
-    },
-    {
-        "version":  14,
-        "tag":  "firmware-r14",
-        "sourceCommit":  "f007e81c7810df46432d9479a5f50ea871e3f2d8",
-        "buildroot":  "2026.05.1\r",
-        "snapclient":  "0.35.0\r",
-        "sendspin":  "10.0.0\r",
-        "publishedAt":  "2026-09-04T03:35:06Z"
-    }
+  {
+    "version": 1,
+    "tag": "firmware-r1",
+    "sourceCommit": "06afc75be807052b06662e94f4d4a78615174498",
+    "buildroot": "2026.05.1",
+    "snapclient": "0.35.0",
+    "sendspin": "1.8.2",
+    "publishedAt": "2026-08-29T01:02:00Z"
+  },
+  {
+    "version": 2,
+    "tag": "firmware-r2",
+    "sourceCommit": "6909b87880932fc7038f1a4395144848815b64e8",
+    "buildroot": "2026.05.1",
+    "snapclient": "0.35.0",
+    "sendspin": "1.8.2",
+    "publishedAt": "2026-08-29T03:07:29Z"
+  },
+  {
+    "version": 3,
+    "tag": "firmware-r3",
+    "sourceCommit": "63e87cdac3670f1ccf9c686f3befaf8f00f1a4c6",
+    "buildroot": "2026.05.1",
+    "snapclient": "0.35.0",
+    "sendspin": "1.8.2",
+    "publishedAt": "2026-08-29T03:40:41Z"
+  },
+  {
+    "version": 4,
+    "tag": "firmware-r4",
+    "sourceCommit": "7d92bf02b9e72cb0116e75d37e580fd911cf7b8b",
+    "buildroot": "2026.05.1",
+    "snapclient": "0.35.0",
+    "sendspin": "1.8.2",
+    "publishedAt": "2026-08-29T03:45:59Z"
+  },
+  {
+    "version": 5,
+    "tag": "firmware-r5",
+    "sourceCommit": "ac001f80738b413c0a8221b5ae01974a68a45b37",
+    "buildroot": "2026.05.1",
+    "snapclient": "0.35.0",
+    "sendspin": "1.8.2",
+    "publishedAt": "2026-08-29T03:53:10Z"
+  },
+  {
+    "version": 6,
+    "tag": "firmware-r6",
+    "sourceCommit": "79cecb38d3af9a92dff32e28dbc3e4ccd7a7f4fd",
+    "buildroot": "2026.05.1",
+    "snapclient": "0.35.0",
+    "sendspin": "1.8.2b",
+    "publishedAt": "2026-08-31T19:42:35Z"
+  },
+  {
+    "version": 7,
+    "tag": "firmware-r7",
+    "sourceCommit": "d3284e8d6b16062ba8051b77c0af1c0d3a3db53d",
+    "buildroot": "2026.05.1",
+    "snapclient": "0.35.0",
+    "sendspin": "1.8.2b",
+    "publishedAt": "2026-08-31T20:13:53Z"
+  },
+  {
+    "version": 8,
+    "tag": "firmware-r8",
+    "sourceCommit": "b5f2fb4f85d34404e4f905c9b71a4c19c9b632d7",
+    "buildroot": "2026.05.1",
+    "snapclient": "0.35.0",
+    "sendspin": "1.8.2b",
+    "publishedAt": "2026-08-31T22:38:04Z"
+  },
+  {
+    "version": 9,
+    "tag": "firmware-r9",
+    "sourceCommit": "624a467a8877f7de20a1605713da097573c9a843",
+    "buildroot": "2026.05.1",
+    "snapclient": "0.35.0",
+    "sendspin": "1.8.2b",
+    "publishedAt": "2026-09-01T08:08:31Z"
+  },
+  {
+    "version": 10,
+    "tag": "firmware-r10",
+    "sourceCommit": "4f9ae16c92ebca5bc6610fb7da1e289b7fa566d1",
+    "buildroot": "2026.05.1",
+    "snapclient": "0.35.0",
+    "sendspin": "1.8.2b",
+    "publishedAt": "2026-09-01T08:20:29Z"
+  },
+  {
+    "version": 11,
+    "tag": "firmware-r11",
+    "sourceCommit": "0e8dd4b530be763bc55eae5275887003bb0b090d",
+    "buildroot": "2026.05.1",
+    "snapclient": "0.35.0",
+    "sendspin": "1.8.2b",
+    "publishedAt": "2026-09-01T14:59:55Z"
+  },
+  {
+    "version": 12,
+    "tag": "firmware-r12",
+    "sourceCommit": "8beaaa1bfe8340313812bb9454a48183f572406b",
+    "buildroot": "2026.05.1",
+    "snapclient": "0.35.0",
+    "sendspin": "1.8.2c",
+    "publishedAt": "2026-09-02T19:05:35Z"
+  },
+  {
+    "version": 13,
+    "tag": "firmware-r13",
+    "sourceCommit": "ec6d9e59656b9cb23994d10f99c0ed0b660dd947",
+    "buildroot": "2026.05.1\r",
+    "snapclient": "0.35.0\r",
+    "sendspin": "10.0.0\r",
+    "publishedAt": "2026-09-04T01:06:53Z"
+  },
+  {
+    "version": 14,
+    "tag": "firmware-r14",
+    "sourceCommit": "f007e81c7810df46432d9479a5f50ea871e3f2d8",
+    "buildroot": "2026.05.1\r",
+    "snapclient": "0.35.0\r",
+    "sendspin": "10.0.0\r",
+    "publishedAt": "2026-09-04T03:35:06Z"
+  },
+  {
+    "version": 15,
+    "tag": "firmware-r15",
+    "sourceCommit": "1963aede38e1bc323a764e0d81e7f749fc3a098f",
+    "buildroot": "2026.05.1\r",
+    "snapclient": "0.35.0\r",
+    "sendspin": "10.0.0\r",
+    "publishedAt": "2026-09-27T05:48:12Z"
+  }
 ]
